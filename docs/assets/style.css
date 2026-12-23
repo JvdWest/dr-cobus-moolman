@@ -17,8 +17,6 @@ img { display: block; max-width: 100%; height: auto; }
 :focus-visible { outline: 3px solid var(--ember); outline-offset: 3px; border-radius: 4px; }
 .skip { position: absolute; left: -99rem; z-index: 20; background: #fff; padding: .75rem 1rem; }
 .skip:focus { left: 1rem; top: 1rem; }
-.draft { background: var(--bone); color: var(--ink); padding: .5rem var(--pad); font-size: .9rem; }
-.draft p { max-width: none; }
 .ph { text-decoration: underline dotted; text-underline-offset: .2em; }
 
 /* header */

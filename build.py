@@ -1,7 +1,7 @@
 """Builds the website into docs/. Run: python build.py   (standard library only)
 
 1. Replace the values in DETAILS (delete a key from PLACEHOLDERS once its value is real).
-2. When PLACEHOLDERS is empty, set LIVE = True. That removes the draft bar and lets Google index the site.
+2. When PLACEHOLDERS is empty, set LIVE = True. That lets Google index the site.
 """
 import html
 import json
@@ -296,7 +296,6 @@ def render(slug, p):
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-{'' if LIVE else '<div class="draft"><p><strong>Draft site.</strong> The photo is a stock model, and the contact details and underlined values are placeholders. Hidden from search engines.</p></div>'}
 <header class="top"><a class="name" href="{r or './'}">{NAME}</a><nav aria-label="Main"><ul>{nav}</ul></nav><a class="btn" href="{TEL}">Call the rooms</a></header>
 <main id="main">{p["body"]}</main>
 <footer><div class="cols"><div><h2>{FULL}</h2><p>Orthopaedic surgeon, Cape Town<br>{d("hospital")}, {d("street")}, {d("suburb")}, {d("postcode")}</p></div>
