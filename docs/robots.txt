@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jvdwest.github.io/dr-cobus-moolman/sitemap.xml
