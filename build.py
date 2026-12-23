@@ -25,8 +25,8 @@ DETAILS = {
     "hpcsa": "MP 0000000",
     "practice_no": "0000000",
 }
-PLACEHOLDERS = {*DETAILS, "photo", "site_url"}
-PHOTO = "doctor-placeholder.webp"
+PLACEHOLDERS = {*DETAILS, "site_url"}
+PHOTO = "dr-cobus-moolman.webp"
 REVIEWED = "Not yet reviewed by Dr Moolman"  # e.g. "Reviewed by Dr Moolman, January 2027"
 
 OUT = Path(__file__).parent / "docs"
@@ -62,7 +62,7 @@ SURGEON = {
     "@type": "Person", "@id": f"{SITE_URL}/#surgeon", "name": NAME, "honorificPrefix": "Dr",
     "givenName": "Willem Jacobus", "familyName": "Moolman",
     "alternateName": ["Willem Jacobus Moolman", "Cobus Moolman", "Dr WJ Moolman"], "jobTitle": "Orthopaedic surgeon",
-    "url": f"{SITE_URL}/about/", "worksFor": {"@id": f"{SITE_URL}/#practice"},
+    "image": f"{SITE_URL}/assets/{PHOTO}", "url": f"{SITE_URL}/about/", "worksFor": {"@id": f"{SITE_URL}/#practice"},
     "knowsAbout": ["Hip replacement", "Knee replacement", "Femur fractures", "ACL and meniscus injuries"],
 }
 WEBSITE = {"@type": "WebSite", "@id": f"{SITE_URL}/#website", "url": f"{SITE_URL}/", "name": NAME, "inLanguage": "en-ZA"}

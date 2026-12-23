@@ -8,7 +8,7 @@ A static site for GitHub Pages. `docs/` is the published site and `build.py` gen
 ## Before launch
 
 1. Fill in `DETAILS` and `SITE_URL` at the top of `build.py`, removing each key from `PLACEHOLDERS` as it becomes real.
-2. Add the real headshot to `docs/assets/` (900 x 1100 px), update `PHOTO`, and remove `"photo"` from `PLACEHOLDERS`.
+2. Replace the interim headshot in `docs/assets/` with a studio photo (900 x 1100 px) when there is one, and update `PHOTO`.
 3. Ask Dr Moolman to check all medical text, the list of treatments and the research entry on the About page. Check the wording against the HPCSA advertising rules, then update `REVIEWED`.
 4. Set `LIVE = True` and rebuild. It refuses while placeholders remain. Going live removes the `noindex` tag.
 
@@ -21,6 +21,6 @@ After launch, add the site to Google Search Console and submit `sitemap.xml`, an
 
 ## Credits
 
-- Doctor photo (placeholder): https://unsplash.com/photos/3HIroMoyre8 and Table Mountain: https://unsplash.com/photos/OoW1DMDCV1Y (Unsplash licence)
+- Table Mountain: https://unsplash.com/photos/OoW1DMDCV1Y (Unsplash licence)
 - Font: Host Grotesk, loaded from Google Fonts
 - The leg is original geometry from `tools/bones.py` (needs numpy, only to change the shapes)
